@@ -8,7 +8,7 @@
 
 기능  | 뷰 | URL | method
 ------------- | ------------- | ------------- | ------------- 
-[매칭 요청](https://github.com/Runner-s-Hi-Release/RunnersHi_Develop_Server/wiki/러닝)| 매칭 대기 | /running/matching| POST
+[매칭 요청](https://github.com/Runner-s-Hi-Release/RunnersHi_Develop_Server/wiki/러닝)| 매칭 대기 | /running/match| POST
 
 
 # ❌ [Error Message](https://github.com/RunnersHi/RunnersHi_Server/wiki/Error-Message)
