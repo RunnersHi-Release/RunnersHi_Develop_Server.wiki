@@ -14,6 +14,23 @@
 [상대방 러닝 조회](https://github.com/RunnersHi-Release/RunnersHi_Develop_Server/wiki/%EB%A7%A4%EC%B9%AD-%EC%9A%94%EC%B2%AD)| 러닝 | /running/opponentRun/:idx| GET
 
 
+# 📝 기록
+기능  | 뷰 | URL | method
+---------------- | ------------- | ------------- | ------------- 
+[모든 기록 조회]()| 모든 기록 조회 | /record/all | GET
+[러닝기록 상세보기]()| 러닝기록 상세보기 | /record/detail/:run_idx/:game_idx | GET
+
+
+# 🥇 랭킹
+기능  | 뷰 | URL | method
+------------- | ------------- | ------------- | ------------- 
+[이달의 러너 조회]()| 유저 랭킹 | /ranking/runners| GET
+[졌.잘.싸 조회]()| 유저 랭킹 | /ranking/losers | GET
+[명예의 전당 조회]()| 유저 랭킹 | /ranking/winners | GET
+[랭킹에 오른 러너 조회]()| 랭킹 러너 detail 조회 | /ranking/detail/:user_idx | GET
+
+
+
 # ❌ [Error Message](https://github.com/RunnersHi/RunnersHi_Server/wiki/Error-Message)
 
 
