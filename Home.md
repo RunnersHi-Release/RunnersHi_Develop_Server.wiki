@@ -20,7 +20,7 @@
 [기록 업데이트](https://github.com/RunnersHi-Release/RunnersHi_Develop_Server/wiki/%EB%9F%AC%EB%8B%9D)| 러닝 | /running/update/:idx | PUT
 [러닝 중단](https://github.com/RunnersHi-Release/RunnersHi_Develop_Server/wiki/%EB%9F%AC%EB%8B%9D)| 러닝 | /running/stopRunning/:idx | PUT
 [순위 조회](https://github.com/RunnersHi-Release/RunnersHi_Develop_Server/wiki/%EB%9F%AC%EB%8B%9D)| 러닝 | /running/ranking/:idx | GET
-[러닝 종료](https://github.com/RunnersHi-Release/RunnersHi_Develop_Server/wiki/%EB%A7%A4%EC%B9%AD-%EC%9A%94%EC%B2%AD)| 러닝 종료 | /running/confirm | PUT
+[러닝 종료](https://github.com/RunnersHi-Release/RunnersHi_Develop_Server/wiki/%EB%A7%A4%EC%B9%AD-%EC%9A%94%EC%B2%AD)| 러닝 종료 | /running/end/:idx | PUT
 
 # 📝 기록
 기능  | 뷰 | URL | method
