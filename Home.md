@@ -8,10 +8,10 @@
 
 기능  | 뷰 | URL | method
 ------------- | ------------- | ------------- | ------------- 
-[매칭 시작](https://github.com/RunnersHi-Release/RunnersHi_Develop_Server/wiki/%EB%A7%A4%EC%B9%AD-%EC%8B%9C%EC%9E%91)| 매칭 대기 | /running/start | POST
-[상대 러너 찾기](https://github.com/RunnersHi-Release/RunnersHi_Develop_Server/wiki/%EB%A7%A4%EC%B9%AD-%EC%8B%9C%EC%9E%91)| 러닝 대기 | /running/find | GET
-[매칭 중단](https://github.com/RunnersHi-Release/RunnersHi_Develop_Server/wiki/%EB%9F%AC%EB%8B%9D-%EC%97%85%EB%8D%B0%EC%9D%B4%ED%8A%B8)| 러닝 | /running/stopMatching | DELETE
-[매칭 확인](https://github.com/RunnersHi-Release/RunnersHi_Develop_Server/wiki/%EB%A7%A4%EC%B9%AD-%EC%9A%94%EC%B2%AD)| 러닝 | /running/confirm | POST
+[매칭 시작](https://github.com/RunnersHi-Release/RunnersHi_Develop_Server/wiki/%EB%A7%A4%EC%B9%AD-%EC%9A%94%EC%B2%AD)| 매칭 대기 | /running/start | POST
+[상대 러너 찾기](https://github.com/RunnersHi-Release/RunnersHi_Develop_Server/wiki/%EB%A7%A4%EC%B9%AD-%EC%9A%94%EC%B2%AD)| 매칭 대기 | /running/find | GET
+[매칭 중단](https://github.com/RunnersHi-Release/RunnersHi_Develop_Server/wiki/%EB%A7%A4%EC%B9%AD-%EC%9A%94%EC%B2%AD)| 매칭 대기 | /running/stopMatching | DELETE
+[매칭 확인](https://github.com/RunnersHi-Release/RunnersHi_Develop_Server/wiki/%EB%A7%A4%EC%B9%AD-%EC%9A%94%EC%B2%AD)| 러닝 대기 | /running/confirm | POST
 
 # 🏃‍♂ 러닝 🏃‍♀
 
