@@ -34,7 +34,20 @@ POST |/user/signUUID|UUID 체크인
         "nickname": "똑똑한 지은",
         "gender": 2,
         "image": 8,
-        "badge": "000000000000",
+        "badge": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+        ],
         "win": 0,
         "lose": 0
     }
