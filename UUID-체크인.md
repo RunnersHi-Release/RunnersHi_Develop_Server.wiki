@@ -66,7 +66,20 @@ POST |/user/signUUID|UUID 체크인
         "nickname": "화가 난 가희",
         "gender": 2,
         "image": 4,
-        "badge": "000000000000",
+        "badge": [
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false,
+            false
+        ],
         "win": 0,
         "lose": 0
     }
