@@ -33,6 +33,7 @@ POST |/user/signUUID|UUID 체크인
         "accessToken": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VySWR4Ijo0LCJ1dWlkIjoic2ZodWVyaWdzOTciLCJnZW5kZXIiOjIsIm5pY2tuYW1lIjoi65iR65iR7ZWcIOyngOydgCIsImltYWdlIjo4LCJiYWRnZSI6IjAwMDAwMDAwMDAwMCIsImlhdCI6MTYwMDc5NjU1MiwiZXhwIjoxNjAwODE4MTUyLCJpc3MiOiJSVU5ORVInUyBISSJ9.4hi2_8DKuMrR2UdC5EF4EMnIGVwoEKPFSfBjTs2WZkM",
         "nickname": "똑똑한 지은",
         "gender": 2,
+        "level": 1,
         "image": 8,
         "badge": [
             false,
