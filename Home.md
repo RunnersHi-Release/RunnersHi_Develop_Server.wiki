@@ -8,7 +8,7 @@
 
 기능  | 뷰 | URL | method
 ------------- | ------------- | ------------- | ------------- 
-[상대 러너 찾기](https://github.com/RunnersHi-Release/RunnersHi_Develop_Server/wiki/%EB%A7%A4%EC%B9%AD-%EC%9A%94%EC%B2%AD)| 매칭 대기 | /running/find | GET
+[상대 러너 찾기](https://github.com/RunnersHi-Release/RunnersHi_Develop_Server/wiki/%EB%A7%A4%EC%B9%AD-%EC%9A%94%EC%B2%AD)| 매칭 대기 | /running/find | POST
 [매칭 중단](https://github.com/RunnersHi-Release/RunnersHi_Develop_Server/wiki/%EB%A7%A4%EC%B9%AD-%EC%9A%94%EC%B2%AD)| 매칭 대기 | /running/stopMatching | DELETE
 [매칭 확인](https://github.com/RunnersHi-Release/RunnersHi_Develop_Server/wiki/%EB%A7%A4%EC%B9%AD-%ED%99%95%EC%9D%B8)| 러닝 대기 | /running/confirm | POST
 
